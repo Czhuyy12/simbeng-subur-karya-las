@@ -11,8 +11,8 @@
 Pengembangan Sistem Informasi Manajemen Proyek dan Rencana Anggaran Biaya (RAB) Bengkel SUBUR KARYA LAS Berbasis Web Menggunakan Laravel.
 
 **Anggota Kelompok:**
-- Deni
-- Ibnu
+- Deni Solehudin
+- Muhammad Ibnu Ali Algifari
 
 ## 2. Deskripsi Aplikasi
 
